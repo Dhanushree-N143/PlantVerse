@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlantVerse — Login</title>
+<meta name="description" content="Log in or create your PlantVerse account, your green companion for a better tomorrow.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="auth-shell">
+  <section class="auth-visual">
+    <div class="blob"></div>
+    <div class="tagline fade-up">
+      <span class="brand">
+        <svg class="leaf-icon floating" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 20c8-1 14-7 15-15C11 6 5 12 4 20Z" fill="currentColor"/>
+        </svg>
+        PlantVerse
+      </span>
+      <h2>Your green companion, for a better tomorrow.</h2>
+      <p>Discover plants, learn to care for them, and swap tips with a community of growers just like you.</p>
+    </div>
+  </section>
+
+  <section class="auth-panel">
+    <div class="auth-card fade-up">
+
+      <!-- ============ LOGIN ============ -->
+      <div id="loginPanel" class="form-panel">
+        <h1>LOGIN <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20c8-1 14-7 15-15C11 6 5 12 4 20Z" fill="#3f7d3a"/></svg></h1>
+        <p class="auth-sub">Welcome back!</p>
+
+        <form id="loginForm" novalidate autocomplete="on">
+          <div class="field">
+            <label for="loginEmail">Username / Mail ID</label>
+            <input type="email" id="loginEmail" name="email" required placeholder="you@example.com" autocomplete="email">
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" name="password" required minlength="6" placeholder="••••••••" autocomplete="current-password">
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="remember-row">
+            <label><input type="checkbox" name="remember"> Remember me</label>
+            <a class="btn-ghost" href="#" onclick="return false;">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width:100%;">Login</button>
+        </form>
+
+        <p class="auth-switch">Not already registered? <button id="showRegister" type="button">Register here</button></p>
+      </div>
+
+      <!-- ============ REGISTER ============ -->
+      <div id="registerPanel" class="form-panel hidden">
+        <h1>JOIN <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20c8-1 14-7 15-15C11 6 5 12 4 20Z" fill="#3f7d3a"/></svg></h1>
+        <p class="auth-sub">Create your PlantVerse account</p>
+
+        <form id="registerForm" novalidate autocomplete="on">
+          <div class="field">
+            <label for="regName">Full Name</label>
+            <input type="text" id="regName" name="fullname" required minlength="2" placeholder="Jane Grower" autocomplete="name">
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" name="email" required placeholder="you@example.com" autocomplete="email">
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="regPhone">Phone</label>
+            <input type="tel" id="regPhone" name="phone" pattern="[0-9+ ]{7,15}" data-pattern-hint="Use digits only, 7–15 characters." placeholder="+91 98765 43210" autocomplete="tel">
+            <p class="error-msg"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="regPassword">Password</label>
+              <input type="password" id="regPassword" name="password" required minlength="6" placeholder="••••••••" autocomplete="new-password">
+              <p class="error-msg"></p>
+            </div>
+            <div class="field">
+              <label for="regConfirm">Confirm</label>
+              <input type="password" id="regConfirm" name="confirmPassword" required minlength="6" placeholder="••••••••" autocomplete="new-password">
+              <p class="error-msg"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="regJoined">Plant parent since</label>
+            <input type="date" id="regJoined" name="joined">
+          </div>
+
+          <button type="submit" class="btn-primary" style="width:100%;">Create account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <button id="showLogin" type="button">Login</button></p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

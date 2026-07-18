@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlantVerse — Plants</title>
+<meta name="description" content="Browse the PlantVerse plant catalogue and search by name or category.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="brand" href="home.html">
+      <svg class="leaf-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 20c8-1 14-7 15-15C11 6 5 12 4 20Z" fill="#3f7d3a"/>
+      </svg>
+      PlantVerse
+    </a>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="plants.html" aria-current="page">Plants</a></li>
+      <li><a href="care-guide.html">Care Guide</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="account-wrap">
+        <button class="avatar-btn" id="navAvatar" type="button" aria-haspopup="true" aria-expanded="false" title="Account">
+          <span id="navAvatarInitial">?</span>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <a class="btn-ghost" href="home.html">&larr; Back to Home</a>
+  <h1 style="margin-top:.6rem;" id="plantsPageTitle">PLANTS</h1>
+
+  <div class="plants-toolbar">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="search" id="plantSearch" placeholder="Search for plants…" aria-label="Search for plants">
+    </div>
+    <div class="filter-chips" id="filterChips">
+      <button class="filter-chip active" data-tag="all">All</button>
+      <button class="filter-chip fav-chip" data-tag="favorites">&hearts; Favourites</button>
+      <button class="filter-chip" data-tag="Popular">Popular</button>
+      <button class="filter-chip" data-tag="Low Maintenance">Low Maintenance</button>
+      <button class="filter-chip" data-tag="Succulent">Succulent</button>
+      <button class="filter-chip" data-tag="Air Purifying">Air Purifying</button>
+      <button class="filter-chip" data-tag="Beginner Friendly">Beginner</button>
+    </div>
+  </div>
+
+  <div class="grid-plants" id="plantsGrid"></div>
+  <div class="empty-state" id="emptyState">
+    <h3>No plants found</h3>
+    <p>Try a different search term or filter.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>🌿 PlantVerse — Your green companion, for a better tomorrow. &nbsp;|&nbsp; <a href="community.html">Join the community</a></p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
